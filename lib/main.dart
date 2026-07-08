@@ -6,9 +6,27 @@ void main() {
   runApp(
     MaterialApp(
       home: Scaffold(
-        appBar: AppBar(
-          title: const Text("Jeevaroshini"),
-          backgroundColor: Colors.red,
+        body: Center(
+          child: Container(
+            
+            height: 200,
+            width:200,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: Colors.blue,
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child:Container(
+              height: 100,
+              width: 100,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: Colors.red,
+                borderRadius: BorderRadius.circular(20),
+              ),
+              child:Text("jeevaroshini"),
+            ),
+          ),
         ),
         
       ),
